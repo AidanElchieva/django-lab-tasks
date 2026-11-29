@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Daxil ol</title>
+</head>
+<body>
+    <h1>İstifadəçi girişi</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+
+        <button type="submit">Daxil ol</button>
+    </form>
+
+    <p>
+        Hesabın yoxdur?
+        <a href="{% url 'register' %}">Qeydiyyatdan keç</a>
+    </p>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Ana səhifə</title>
+</head>
+<body>
+    <h1>Xoş gəlmisiniz!</h1>
+
+    <h2>Tələbə qeydləri</h2>
+
+    {% for record in records %}
+        <div>
+            <h3>{{ record.title }}</h3>
+            <p>{{ record.description }}</p>
+
+            {% if perms.accounts.change_studentrecord %}
+                <a href="{% url 'edit_record' record.pk %}">Redaktə et</a>
+            {% endif %}
+
+            {% if perms.accounts.delete_studentrecord %}
+                <a href="{% url 'delete_record' record.pk %}">Sil</a>
+            {% endif %}
+        </div>
+    {% empty %}
+        <p>Hələ heç bir qeyd yoxdur.</p>
+    {% endfor %}
+
+    <form method="POST" action="{% url 'logout' %}">
+        {% csrf_token %}
+        <button type="submit">Sistemdən çıxış</button>
+    </form>
+</body>
+</html>

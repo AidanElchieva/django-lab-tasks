@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Qeydi sil</title>
+</head>
+<body>
+    <h1>Qeydi silmək istəyirsiniz?</h1>
+
+    <p>{{ record.title }}</p>
+
+    <form method="POST">
+        {% csrf_token %}
+        <button type="submit">Bəli, sil</button>
+    </form>
+
+    <a href="{% url 'home' %}">Ləğv et</a>
+</body>
+</html>

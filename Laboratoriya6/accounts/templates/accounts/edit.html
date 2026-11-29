@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Məlumatı redaktə et</title>
+</head>
+<body>
+    <h1>Tələbə qeydini redaktə et</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+
+        <button type="submit">Yadda saxla</button>
+    </form>
+
+    <a href="{% url 'home' %}">Ana səhifəyə qayıt</a>
+</body>
+</html>
