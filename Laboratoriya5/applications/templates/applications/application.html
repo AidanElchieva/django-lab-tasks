@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Tələbə müraciəti</title>
+</head>
+<body>
+    <h1>Tələbə müraciət forması</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+
+        <button type="submit">Müraciəti göndər</button>
+    </form>
+
+    <a href="{% url 'register' %}">Qeydiyyat səhifəsinə qayıt</a>
+</body>
+</html>
