@@ -12,3 +12,11 @@ Bu laboratoriya işində müasir web framework-lər araşdırılmış və onlar�
 ## Nəticə
 
 Araşdırma nəticəsində məlum oldu ki, Django geniş funksionallığı və təhlükəsizlik imkanları ilə böyük layihələr üçün əlverişlidir. FastAPI sürətli API xidmətlərinin hazırlanmasında, Express.js isə çevik və dinamik veb tətbiqlərin yaradılmasında istifadə olunur.
+## İcra qaydası
+
+1. Python və Git quraşdırılır.
+2. Virtual mühit yaradılır: `python -m venv venv`
+3. Virtual mühit aktivləşdirilir: `.\venv\Scripts\Activate.ps1`
+4. Layihə GitHub repository-yə göndərilir.
+
+GitHub repository: https://github.com/AidanElchieva/django-lab-tasks
