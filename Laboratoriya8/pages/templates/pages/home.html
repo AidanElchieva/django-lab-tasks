@@ -1,0 +1,17 @@
+{% extends 'pages/base.html' %}
+{% load static %}
+
+{% block title %}Ana səhifə{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h2>Saytımıza xoş gəlmisiniz!</h2>
+
+    <p>
+        Biz müasir texnologiyalar və keyfiyyətli xidmətlər təqdim edirik.
+        Məqsədimiz istifadəçilərə rahat və faydalı məlumatlar çatdırmaqdır.
+    </p>
+
+    <img src="{% static 'images/home.jpg' %}" alt="Ana səhifə şəkli">
+</section>
+{% endblock %}
