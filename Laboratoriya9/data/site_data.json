@@ -1,0 +1,12 @@
+{
+    "site_name": "Mənim Texnologiya Saytım",
+    "welcome_message": "Texnologiya dünyasına xoş gəlmisiniz!",
+    "announcements": [
+        "Yeni xəbərlər saytımıza əlavə edildi.",
+        "Saytımızda müasir texnologiyalar haqqında məlumatlar paylaşılır."
+    ],
+    "contact": {
+        "email": "info@example.com",
+        "phone": "+994 50 123 45 67"
+    }
+}
